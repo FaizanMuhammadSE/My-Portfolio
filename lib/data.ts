@@ -53,6 +53,18 @@ export const projects = [
     tech: ["React.js", "Next.js", "TypeScript", "Cypress", "MUI"],
   },
   {
+    name: "Gen AI Capabilities",
+    client: "Confiz",
+    description:
+      "A SharePoint-based web platform built with SPX React, showcasing the company's AI offerings and highlighting key achievements in the AI space.",
+    bullets: [
+      "Built an interactive SharePoint site using SPX React to communicate AI capabilities to stakeholders.",
+      "Presented AI products, services, and milestones in a clean, accessible interface.",
+      "Collaborated with content and design teams to ensure accurate and engaging presentation.",
+    ],
+    tech: ["SPX React", "SharePoint", "TypeScript", "CSS"],
+  },
+  {
     name: "Coinfiz",
     client: "Confiz",
     description:
@@ -63,6 +75,19 @@ export const projects = [
       "Collaborated closely with the team to ship high-quality features under tight deadlines.",
     ],
     tech: ["React.js", "TypeScript", "Vitest", "RTL", "SSO"],
+  },
+  {
+    name: "Enterprise Supply Chain",
+    client: "Confiz",
+    description:
+      "Contributed from initial POC through full NextGen migration of an enterprise-level supply chain platform, rebuilt with a modern Microfrontend architecture.",
+    bullets: [
+      "Drove the migration from legacy system to a scalable NextGen Microfrontend architecture using React.js.",
+      "Built and maintained a custom reusable component library shared across micro-apps.",
+      "Implemented state management with Redux Toolkit and Redux Toolkit Query for efficient data fetching.",
+      "Set up and maintained Azure Pipelines for CI/CD across multiple frontend modules.",
+    ],
+    tech: ["React.js", "Microfrontends", "Redux Toolkit", "RTK Query", "MUI", "Azure Pipelines"],
   },
 ];
 
