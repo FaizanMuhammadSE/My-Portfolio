@@ -1,0 +1,101 @@
+export const personalInfo = {
+  name: "Faizan Muhammad",
+  title: "Software Engineer",
+  subtitle: "Frontend Developer",
+  tagline: "Crafting performant, accessible web experiences with React & Next.js",
+  email: "faizan.mohammad.jutt@gmail.com",
+  phone: "+923044665504",
+  location: "Lahore, Pakistan",
+  linkedin: "https://www.linkedin.com/in/faizan-muhammad-se",
+  github: "https://github.com/FaizanMuhammadSE",
+  objective:
+    "Passionate software engineer with 2.5+ years of experience building web applications and translating business requirements into clean, maintainable software solutions. Skilled at writing clear, concise code that is easy to maintain and troubleshoot.",
+};
+
+export const skills = {
+  Frontend: ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3"],
+  "State & Data": ["Redux", "SWR", "Context API"],
+  Testing: ["Cypress", "Vitest", "React Testing Library"],
+  Tools: ["Git", "Postman", "VS Code", "Jira", "Confluence", "Storybook"],
+  Other: ["SQL", "Express.js", "Microfrontends"],
+};
+
+export const experience = [
+  {
+    company: "Confiz Limited",
+    role: "Software Engineer",
+    period: "July 2022 – Present",
+    location: "Lahore, Pakistan",
+    type: "Full-time",
+    bullets: [
+      "Built frontend features using Next.js, TypeScript, CSS, and MUI for a Fortune 500 client's health and drug data management platform.",
+      "Designed and developed extensive reusable component libraries using React.js and Next.js, enhancing overall codebase quality.",
+      "Implemented reusable fetcher hooks with SWR, pagination, and caching strategies — significantly boosting response times.",
+      "Achieved 80%+ test coverage across all developed features ensuring production stability.",
+    ],
+  },
+];
+
+export const projects = [
+  {
+    name: "GPH Carbon",
+    client: "Walmart",
+    description:
+      "UI development for Walmart's Carbon application — a cloud-based re-envisioning of the GPH pharmacy management system.",
+    bullets: [
+      "Implemented UI modules for search, infinite scroll, detail pages, and add/edit drug data, associations, and packaging.",
+      "Developed reusable React.js & Next.js components with comprehensive Cypress unit tests.",
+      "Fixed critical bugs and provided ongoing post-production support.",
+    ],
+    tech: ["React.js", "Next.js", "TypeScript", "Cypress", "MUI"],
+  },
+  {
+    name: "Coinfix",
+    client: "Confiz",
+    description:
+      "A dual-mode platform (Admin + User) with Admin authentication and SSO for users — delivered under tight deadlines.",
+    bullets: [
+      "Achieved 85% unit test coverage using Vitest and React Testing Library.",
+      "Delivered the full React user app in one week due to iOS app delays.",
+      "Collaborated closely with the team to ship high-quality features under tight deadlines.",
+    ],
+    tech: ["React.js", "TypeScript", "Vitest", "RTL", "SSO"],
+  },
+];
+
+export const education = {
+  institution: "Punjab University College of Information Technology",
+  degree: "Bachelor of Science, Software Engineering",
+  period: "September 2018 – June 2022",
+  gpa: "3.51 / 4.0",
+};
+
+export const certifications = [
+  {
+    name: "React – The Complete Guide 2024 (incl. React Router & Redux)",
+    issuer: "Udemy",
+  },
+  {
+    name: "Next.js 14 & React – The Complete Guide",
+    issuer: "Udemy",
+  },
+  {
+    name: "Problem Solving",
+    issuer: "HackerRank",
+  },
+];
+
+export const awards = [
+  {
+    title: "Value Champion Award",
+    org: "Confiz Limited",
+    description: "Awarded for exceptional contributions to the team and client projects.",
+  },
+];
+
+export const stats = [
+  { label: "Years Experience", value: "2.5+" },
+  { label: "Projects Delivered", value: "10+" },
+  { label: "Test Coverage", value: "80%+" },
+  { label: "Fortune 500 Client", value: "1" },
+];
