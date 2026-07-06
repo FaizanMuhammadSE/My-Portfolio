@@ -9,15 +9,15 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/faizan-muhammad-se",
   github: "https://github.com/FaizanMuhammadSE",
   objective:
-    "Passionate software engineer with 2.5+ years of experience building web applications and translating business requirements into clean, maintainable software solutions. Skilled at writing clear, concise code that is easy to maintain and troubleshoot.",
+    "Passionate software engineer with 4+ years of experience building web applications and translating business requirements into clean, maintainable software solutions. Skilled at writing clear, concise code that is easy to maintain and troubleshoot.",
 };
 
 export const skills = {
   Frontend: ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3"],
   "State & Data": ["Redux", "SWR", "Context API"],
   Testing: ["Cypress", "Vitest", "React Testing Library"],
-  Tools: ["Git", "Postman", "VS Code", "Jira", "Confluence", "Storybook"],
-  Other: ["SQL", "Express.js", "Microfrontends"],
+  Tools: ["Git", "Azure DevOps", "Postman", "VS Code", "Jira", "Confluence", "Storybook"],
+  Other: ["SQL", "Express.js", "Microfrontends", "Feature Flagging", "Authorization"],
 };
 
 export const experience = [
@@ -29,9 +29,12 @@ export const experience = [
     type: "Full-time",
     bullets: [
       "Built frontend features using Next.js, TypeScript, CSS, and MUI for a Fortune 500 client's health and drug data management platform.",
-      "Designed and developed extensive reusable component libraries using React.js and Next.js, enhancing overall codebase quality.",
+      "Designed and developed extensive reusable component libraries, published via Azure Artifacts for cross-team consumption.",
+      "Architected and implemented Microfrontend solutions, enabling independent deployment and scaling of frontend modules.",
+      "Implemented Authentication & Authorization flows and Feature Flagging systems for controlled rollouts.",
+      "Set up and maintained Azure DevOps CI/CD pipelines for automated builds, testing, and deployments.",
       "Implemented reusable fetcher hooks with SWR, pagination, and caching strategies — significantly boosting response times.",
-      "Achieved 80%+ test coverage across all developed features ensuring production stability.",
+      "Led performance optimizations across the codebase and achieved 80%+ test coverage on all developed features.",
     ],
   },
 ];
@@ -50,7 +53,7 @@ export const projects = [
     tech: ["React.js", "Next.js", "TypeScript", "Cypress", "MUI"],
   },
   {
-    name: "Coinfix",
+    name: "Coinfiz",
     client: "Confiz",
     description:
       "A dual-mode platform (Admin + User) with Admin authentication and SSO for users — delivered under tight deadlines.",
@@ -87,6 +90,11 @@ export const certifications = [
 
 export const awards = [
   {
+    title: "High Flyer Award",
+    org: "Confiz Limited",
+    description: "Recognized as a high performer for outstanding impact and delivery.",
+  },
+  {
     title: "Value Champion Award",
     org: "Confiz Limited",
     description: "Awarded for exceptional contributions to the team and client projects.",
@@ -94,7 +102,7 @@ export const awards = [
 ];
 
 export const stats = [
-  { label: "Years Experience", value: "2.5+" },
+  { label: "Years Experience", value: "4+" },
   { label: "Projects Delivered", value: "10+" },
   { label: "Test Coverage", value: "80%+" },
   { label: "Fortune 500 Client", value: "1" },

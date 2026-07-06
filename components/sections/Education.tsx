@@ -62,13 +62,15 @@ export default function Education() {
                 <Award className="h-5 w-5" />
                 <h3 className="font-semibold">Awards</h3>
               </div>
-              {awards.map((award, idx) => (
-                <div key={idx}>
-                  <p className="font-bold text-sm">{award.title}</p>
-                  <p className="text-violet-300 text-xs font-medium mt-0.5">{award.org}</p>
-                  <p className="text-muted-foreground text-sm mt-1">{award.description}</p>
-                </div>
-              ))}
+              <div className="space-y-4">
+                {awards.map((award, idx) => (
+                  <div key={idx} className={idx > 0 ? "pt-4 border-t border-violet-500/10" : ""}>
+                    <p className="font-bold text-sm">{award.title}</p>
+                    <p className="text-violet-300 text-xs font-medium mt-0.5">{award.org}</p>
+                    <p className="text-muted-foreground text-sm mt-1">{award.description}</p>
+                  </div>
+                ))}
+              </div>
             </motion.div>
           </div>
 
