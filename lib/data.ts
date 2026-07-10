@@ -163,3 +163,21 @@ export const stats = [
   { label: 'Test Coverage', value: '80%+' },
   { label: 'Fortune 500 Client', value: '1' },
 ];
+
+export const blogs = [
+  {
+    title:
+      'From Software Engineer to System Designer — Complete Learning Roadmap',
+    description:
+      'A comprehensive, step-by-step roadmap to transition your career from writing software into designing highly scalable, reliable, and fault-tolerant distributed systems.',
+    date: 'July 2026',
+    readTime: '8 min read',
+    url: 'https://medium.com/p/19e608b7fa00?postPublishedType=initial',
+    tags: [
+      'System Design',
+      'Software Engineering',
+      'Career Growth',
+      'Distributed Systems',
+    ],
+  },
+];
