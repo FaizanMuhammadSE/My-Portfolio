@@ -160,11 +160,57 @@ export const awards = [
 export const stats = [
   { label: 'Years Experience', value: '4+' },
   { label: 'Projects Delivered', value: '10+' },
-  { label: 'Test Coverage', value: '80%+' },
+  { label: 'Test Coverage', value: '90%+' },
   { label: 'Fortune 500 Client', value: '1' },
 ];
 
 export const blogs = [
+  {
+    title: 'System Design Journey — Chapter 4: Latency vs. Throughput',
+    description:
+      'Demystifying one of the most common misconceptions in performance optimization: Latency (time to process a request) vs. Throughput (requests processed over time).',
+    date: 'July 2026',
+    readTime: '2 min read',
+    url: 'https://medium.com/@jutt41697/system-design-journey-chapter-4-latency-vs-throughput-40ca652f9bf3',
+    tags: [
+      'System Design',
+      'Performance Tuning',
+      'Latency',
+      'Throughput',
+      'Software Architecture',
+    ],
+  },
+  {
+    title:
+      'System Design Journey — Chapter 3: The Four Pillars of a Good System',
+    description:
+      'Building a successful system isn’t just about making it work — it’s about making it work well. Exploring the trade-offs between the four fundamental pillars: Scalability, Availability, Reliability, and Maintainability.',
+    date: 'July 2026',
+    readTime: '2 min read',
+    url: 'https://medium.com/@jutt41697/system-design-journey-chapter-3-the-four-pillars-of-a-good-system-37f0826b71a9',
+    tags: [
+      'System Design',
+      'Scalability',
+      'Reliability',
+      'Availability',
+      'Maintainability',
+    ],
+  },
+  {
+    title:
+      'System Design Journey — Chapter 2: Functional vs. Non-Functional Requirements',
+    description:
+      'Don’t jump to the solution before understanding the problem. Understanding the crucial distinction between what a system should do (functional) versus how well it should perform (non-functional) before writing any code.',
+    date: 'July 2026',
+    readTime: '1 min read',
+    url: 'https://medium.com/@jutt41697/system-design-journey-chapter-2-functional-vs-non-functional-requirements-36582233ee92',
+    tags: [
+      'System Design',
+      'Software Architecture',
+      'System Requirements',
+      'Distributed Systems',
+    ],
+  },
   {
     title:
       'From Software Engineer to System Designer — Complete Learning Roadmap',
